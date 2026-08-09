@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>دورك | احجز دورك بسهولة</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+      <div class="container header-content">
+        <a href="#home" class="logo">
+          <span class="logo-icon">🎟️</span>
+          <span>دورك</span>
+        </a>
+
+        <nav class="navbar">
+          <a href="#home" class="nav-link active"> الرئيسية </a>
+
+          <a href="#places" class="nav-link"> الأماكن </a>
+
+          <a href="#tickets" class="nav-link"> تذاكري </a>
+
+          <a href="#management" class="nav-link"> إدارة الطابور </a>
+
+          <a href="#about" class="nav-link"> عن النظام </a>
+        </nav>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+      <!-- ================= HERO ================= -->
+
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <span class="small-title"> 🎟️ نظام حجز الأدوار </span>
+
+            <h1>
+              احجز دورك
+              <span>ومتقفش في الطابور</span>
+            </h1>
+
+            <p>
+              احجز رقمك من مكانك، تابع دورك من موبايلك، وروح للمكان لما دورك
+              يقرب.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#places" class="btn btn-primary btn-large">
+                ابدأ الحجز الآن
+              </a>
+
+              <a href="#how-it-works" class="btn btn-outline btn-large">
+                كيف يعمل النظام؟
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Ticket -->
+
+          <div class="queue-preview">
+            <div class="queue-preview-top">
+              <span> تذكرتك </span>
+
+              <span class="status-badge waiting"> 🟢 في الانتظار </span>
+            </div>
+
+            <div class="preview-place">مخبز البركة</div>
+
+            <div class="preview-ticket-number">47</div>
+
+            <span class="preview-label"> رقم تذكرتك </span>
+
+            <div class="preview-info">
+              <div>
+                <span>الدور الحالي</span>
+                <strong>43</strong>
+              </div>
+
+              <div>
+                <span>أمامك</span>
+                <strong>3</strong>
+              </div>
+
+              <div>
+                <span>الانتظار</span>
+                <strong>9 د</strong>
+              </div>
+            </div>
+
+            <div class="preview-message">🔔 دورك يقترب</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FEATURES ================= -->
+
+      <section class="features">
+        <div class="container">
+          <div class="section-title">
+            <span>لماذا دورك؟</span>
+
+            <h2>وقتك أهم من الطابور</h2>
+
+            <p>
+              نظام بسيط يساعدك تحجز دورك وتتابعه بدون ما تضيع وقتك في الانتظار.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon blue">🎟️</div>
+
+              <h3>احجز بسهولة</h3>
+
+              <p>خد رقمك في خطوات بسيطة.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon green">⏱️</div>
+
+              <h3>وفر وقتك</h3>
+
+              <p>متضطرش تفضل واقف في الطابور.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon purple">👀</div>
+
+              <h3>تابع دورك</h3>
+
+              <p>اعرف الدور الحالي وعدد الأشخاص قبلك.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon orange">📍</div>
+
+              <h3>أماكن متعددة</h3>
+
+              <p>اختار المكان والخدمة المناسبة ليك.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PLACES ================= -->
+
+      <section class="places" id="places">
+        <div class="container">
+          <div class="section-title">
+            <span>احجز دورك</span>
+
+            <h2>اختر نوع الخدمة</h2>
+
+            <p>اختار القسم وبعدها المكان اللي عايز تحجز فيه.</p>
+          </div>
+
+          <!-- Categories -->
+
+          <div id="categoriesView">
+            <div class="categories-grid" id="categoriesGrid">
+              <!-- JavaScript -->
+            </div>
+          </div>
+
+          <!-- Places -->
+
+          <div id="placesView" class="hidden">
+            <button
+              class="btn btn-outline back-button"
+              id="backToCategoriesBtn"
+            >
+              ← الرجوع للأقسام
+            </button>
+
+            <div class="places-header">
+              <div>
+                <span class="selected-category-label"> الأماكن </span>
+
+                <h2 id="selectedCategoryTitle">اختر المكان</h2>
+              </div>
+            </div>
+
+            <div class="search-box">
+              <span> 🔎 </span>
+
+              <input
+                type="text"
+                id="placeSearch"
+                placeholder="ابحث عن مكان..."
+              />
+            </div>
+
+            <div class="places-list" id="placesList">
+              <!-- JavaScript -->
+            </div>
+          </div>
+
+          <!-- Booking -->
+
+          <div id="bookingView" class="booking-view hidden">
+            <!-- JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HOW IT WORKS ================= -->
+
+      <section class="how-it-works" id="how-it-works">
+        <div class="container">
+          <div class="section-title">
+            <span>ببساطة</span>
+
+            <h2>كيف يعمل النظام؟</h2>
+          </div>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step-number">01</div>
+
+              <h3>اختار المكان</h3>
+
+              <p>اختار نوع الخدمة والمكان اللي عايز تروحه.</p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">02</div>
+
+              <h3>احجز دورك</h3>
+
+              <p>اضغط احجز دورك وخد رقم التذكرة.</p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">03</div>
+
+              <h3>تابع الطابور</h3>
+
+              <p>تابع الدور الحالي من موبايلك.</p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">04</div>
+
+              <h3>روح في وقتك</h3>
+
+              <p>لما دورك يقرب توجه للمكان.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TICKETS ================= -->
+
+      <section class="tickets" id="tickets">
+        <div class="container">
+          <div class="section-title">
+            <span>حجوزاتك</span>
+
+            <h2>تذاكري</h2>
+
+            <p>تابع كل التذاكر اللي حجزتها.</p>
+          </div>
+
+          <div class="ticket-section">
+            <div class="sub-title">التذاكر الحالية</div>
+
+            <div id="activeTickets" class="ticket-list">
+              <!-- JavaScript -->
+            </div>
+
+            <div class="sub-title history-title">التذاكر السابقة</div>
+
+            <div id="historyTickets" class="ticket-list">
+              <!-- JavaScript -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MANAGEMENT ================= -->
+
+      <section class="management" id="management">
+        <div class="container">
+          <div class="section-title">
+            <span>إدارة الطابور</span>
+
+            <h2>إدارة الأدوار</h2>
+
+            <p>اختر المكان وتابع الطابور من هنا.</p>
+          </div>
+
+          <div class="management-card">
+            <label for="managementPlace"> اختر المكان </label>
+
+            <select id="managementPlace">
+              <!-- JavaScript -->
+            </select>
+
+            <div id="managementContent" class="management-content">
+              <!-- JavaScript -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+
+      <section class="about" id="about">
+        <div class="container about-content">
+          <div>
+            <span class="small-title"> عن النظام </span>
+
+            <h2>ليه تستنى في الطابور؟</h2>
+
+            <p>
+              دورك هو نظام بسيط لحجز ومتابعة الأدوار. بدل ما تفضل واقف مستني،
+              احجز رقمك من مكانك وتابع الدور لحد ما يقرب دورك.
+            </p>
+
+            <a href="#places" class="btn btn-primary"> احجز دورك الآن </a>
+          </div>
+
+          <div class="about-box">
+            <div class="about-icon">🎟️</div>
+
+            <h3>دورك محفوظ</h3>
+
+            <p>احجز، تابع، وروح في الوقت المناسب.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div>
+          <a href="#home" class="logo footer-logo">
+            <span>🎟️</span>
+            دورك
+          </a>
+
+          <p>نظام بسيط لحجز ومتابعة الأدوار.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home"> الرئيسية </a>
+
+          <a href="#places"> الأماكن </a>
+
+          <a href="#tickets"> تذاكري </a>
+
+          <a href="#management"> إدارة الطابور </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 دورك — جميع الحقوق محفوظة</p>
+      </div>
+    </footer>
+
+    <!-- ================= TOAST ================= -->
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
