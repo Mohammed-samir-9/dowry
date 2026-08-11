@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>دورك | احجز دورك بسهولة ومتقفش في الطابور</title>
+    
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+      <div class="container header-content">
+        <a href="#home" class="logo" id="logoLink">
+          <span class="logo-icon">🎟️</span>
+          <span>دورك</span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+          <a href="#home" class="nav-link active" id="navHome" data-section="home"> الرئيسية </a>
+          <a href="#places" class="nav-link" id="navPlaces" data-section="places"> الأماكن </a>
+          <a href="#tickets" class="nav-link" id="navTickets" data-section="tickets"> تذاكري </a>
+          <a href="#management" class="nav-link hidden" id="managementNavLink" data-section="management"> إدارة الطابور </a>
+          <a href="#about" class="nav-link" id="navAbout" data-section="about"> عن النظام </a>
+        </nav>
+
+        <div class="header-actions">
+          <!-- Auth Container / User Dropdown Area -->
+          <div class="user-profile-wrapper">
+            <button class="user-auth-btn" id="authBtn">
+              <span id="userStatusIcon">👤</span>
+              <span id="userStatusText">تسجيل الدخول / حساب جديد</span>
+            </button>
+
+            <!-- User Menu Popover Box -->
+            <div id="userDropdownMenu" class="user-dropdown-box hidden">
+              <div class="dropdown-header">
+                <div class="dropdown-avatar" id="dropdownAvatar">👤</div>
+                <div>
+                  <h4 id="dropdownUserName">أحمد محمد</h4>
+                  <span id="dropdownUserRole" class="role-badge customer">زبون / عميل</span>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <p class="dropdown-email" id="dropdownUserEmail">email@example.com</p>
+              <div class="dropdown-divider"></div>
+              <button class="dropdown-logout-btn" id="logoutBtn">
+                🚪 تسجيل الخروج
+              </button>
+            </div>
+          </div>
+
+          <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+      <!-- ================= HERO & FEATURES (HOME SECTION ONLY) ================= -->
+
+      <section class="hero section-view" id="home">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <span class="small-title"> 🎟️ نظام حجز ومتابعة الأدوار </span>
+
+            <h1>
+              احجز دورك
+              <span>ومتقفش في الطابور</span>
+            </h1>
+
+            <p>
+              احجز رقمك من مكانك، تابع دورك من موبايلك، وروح للمكان لما دورك
+              يقرب بدون تضيع وقتك في الانتظار.
+            </p>
+
+            <div class="hero-buttons">
+              <button class="btn btn-primary btn-large" id="startBookingBtn">
+                ابدأ الحجز الآن 🎟️
+              </button>
+
+              <button class="btn btn-outline btn-large" id="howItWorksBtn">
+                كيف يعمل النظام؟ 🤔
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- FEATURES SECTION INSIDE HOME ONLY -->
+        <div class="features-in-home" id="how-it-works">
+          <div class="container">
+            <div class="section-title">
+              <span>لماذا دورك؟</span>
+              <h2>وقتك أهم من الطابور</h2>
+              <p>
+                نظام بسيط يساعدك تحجز دورك وتتابعه بدون ما تضيع وقتك في الانتظار.
+              </p>
+            </div>
+
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="feature-icon blue">🎟️</div>
+                <h3>احجز بسهولة</h3>
+                <p>خد رقمك في خطوات بسيطة.</p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon green">⏱️</div>
+                <h3>وفر وقتك</h3>
+                <p>متضطرش تفضل واقف في الطابور.</p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon purple">👀</div>
+                <h3>تابع دورك</h3>
+                <p>اعرف الدور الحالي والأشخاص قبلك.</p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon orange">📍</div>
+                <h3>أماكن متعددة</h3>
+                <p>اختار المكان والخدمة المناسبة ليك.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PLACES ================= -->
+
+      <section class="places section-view hidden" id="places">
+        <div class="container">
+          <div class="section-title">
+            <span>احجز دورك</span>
+            <h2>اختر نوع الخدمة</h2>
+            <p>اختار القسم وبعدها المكان اللي عايز تحجز فيه.</p>
+          </div>
+
+          <!-- Categories View -->
+          <div id="categoriesView">
+            <div class="categories-grid" id="categoriesGrid">
+              <!-- JavaScript Dynamic Categories -->
+            </div>
+          </div>
+
+          <!-- Places List View -->
+          <div id="placesView" class="hidden">
+            <button class="btn btn-outline back-button" id="backToCategoriesBtn">
+              ← الرجوع للأقسام
+            </button>
+
+            <div class="places-header">
+              <div>
+                <span class="selected-category-label"> الأماكن المتاحة </span>
+                <h2 id="selectedCategoryTitle">اختر المكان</h2>
+              </div>
+            </div>
+
+            <div class="places-list" id="placesList">
+              <!-- JavaScript Dynamic Places -->
+            </div>
+          </div>
+
+          <!-- Booking Confirmation View -->
+          <div id="bookingView" class="booking-view hidden">
+            <!-- JavaScript Dynamic Booking View -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TICKETS ================= -->
+
+      <section class="tickets section-view hidden" id="tickets">
+        <div class="container">
+          <div class="section-title">
+            <span>حجوزاتك</span>
+            <h2>تذاكري</h2>
+            <p>تابع كل التذاكر اللي حجزتها وحالة دورك الحالية.</p>
+
+            <div class="tickets-header-actions">
+              <button class="btn btn-primary" id="bookAnotherTicketBtn">
+                🎟️ احجز تذكرة أخرى
+              </button>
+            </div>
+          </div>
+
+          <div class="ticket-section">
+            <div class="sub-title">التذاكر الحالية</div>
+            <div id="activeTickets" class="ticket-list">
+              <!-- JavaScript Dynamic Active Tickets -->
+            </div>
+
+            <div class="sub-title history-title">التذاكر السابقة</div>
+            <div id="historyTickets" class="ticket-list">
+              <!-- JavaScript Dynamic History Tickets -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MANAGEMENT ================= -->
+
+      <section class="management section-view hidden" id="management">
+        <div class="container">
+          <div class="section-title">
+            <span>إدارة الطابور (للموظفين)</span>
+            <h2>إدارة الأدوار</h2>
+            <p>اختر مكان عملك وتابع حركة الطابور من هنا.</p>
+          </div>
+
+          <div class="management-card">
+            <label for="managementPlace" class="management-label">
+              🏢 اختر مكان عملك
+            </label>
+
+            <select id="managementPlace" class="management-select">
+              <!-- JavaScript Dynamic Options -->
+            </select>
+
+            <div id="managementContent" class="management-content">
+              <!-- JavaScript Dynamic Content -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT (CENTERED & BALANCED DESIGN) ================= -->
+
+      <section class="about section-view hidden" id="about">
+        <div class="container about-wrapper">
+          <div class="section-title">
+            <span>عن النظام</span>
+            <h2>ليه تستنى في الطابور؟</h2>
+            <p>دورك هو النظام الذكي والأول لحجز ومتابعة الأدوار بدون ضياع للوقت.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <div class="about-card-icon">⚡</div>
+              <h3>توفير الوقت</h3>
+              <p>بدل ما تفضل واقف مستني في المكان، احجز رقمك من أي مكان وتابع الطابور من موبايلك بسهولة.</p>
+            </div>
+
+            <div class="about-card">
+              <div class="about-card-icon">🎟️</div>
+              <h3>دورك محفوظ</h3>
+              <p>تذكرتك ورقمك محفوظين في النظام، وروح للمكان بالضبط لما قرب دورك يجي.</p>
+            </div>
+
+            <div class="about-card">
+              <div class="about-card-icon">📊</div>
+              <h3>متابعة فورية</h3>
+              <p>اعرف كم شخص قدامك والوقت المتوقع المتبقي لاستلام خدمتك بدون تخمين.</p>
+            </div>
+          </div>
+
+          <div class="about-cta">
+            <button class="btn btn-primary btn-large" id="aboutStartBookingBtn">
+              احجز دورك الآن 🎟️
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div>
+          <a href="#home" class="logo footer-logo">
+            <span>🎟️</span>
+            دورك
+          </a>
+          <p>نظام بسيط وذكي لحجز ومتابعة الأدوار — وقتك أهم من الطابور.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home" class="footer-nav-link" id="footerNavHome" data-section="home"> الرئيسية </a>
+          <a href="#places" class="footer-nav-link" id="footerNavPlaces" data-section="places"> الأماكن </a>
+          <a href="#tickets" class="footer-nav-link" id="footerNavTickets" data-section="tickets"> تذاكري </a>
+          <a href="#about" class="footer-nav-link" id="footerNavAbout" data-section="about"> عن النظام </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 دورك — جميع الحقوق محفوظة</p>
+      </div>
+    </footer>
+
+    <!-- ================= AUTH MODAL (LOGIN & SIGN UP) ================= -->
+
+    <div id="authModal" class="modal-overlay hidden">
+      <div class="modal-card">
+        <button class="modal-close-btn" id="closeAuthModal">✕</button>
+        
+        <!-- Modal Auth Mode Toggle -->
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="tabLogin">تسجيل الدخول (Login)</button>
+          <button class="auth-tab" id="tabSignUp">حساب جديد (Sign Up)</button>
+        </div>
+
+        <div class="modal-header">
+          <div class="modal-icon" id="modalHeaderIcon">🔐</div>
+          <h2 id="modalHeaderTitle">تسجيل الدخول</h2>
+          <p id="modalHeaderSubtitle">أدخل بيانات حسابك للاستمرار</p>
+        </div>
+
+        <form id="authForm">
+          <!-- Full Name Input (Appears in Sign Up mode) -->
+          <div class="form-group hidden" id="groupName">
+            <label for="authName">الاسم الكامل</label>
+            <input type="text" id="authName" placeholder="أدخل اسمك الكريم" />
+          </div>
+
+          <!-- Role Selector -->
+          <div class="form-group">
+            <label>نوع الحساب</label>
+            <div class="role-selector">
+              <label class="role-option active" id="roleCustomerLabel">
+                <input type="radio" name="userRole" value="customer" checked />
+                <span class="role-icon">👤</span>
+                <span class="role-title">زبون / عميل</span>
+              </label>
+
+              <label class="role-option" id="roleStaffLabel">
+                <input type="radio" name="userRole" value="staff" />
+                <span class="role-icon">💼</span>
+                <span class="role-title">موظف / إدارة</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="authEmail">البريد الإلكتروني</label>
+            <input type="email" id="authEmail" placeholder="example@dawry.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="authPassword">كلمة السر</label>
+            <input type="password" id="authPassword" placeholder="••••••••" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-large btn-block" id="authSubmitBtn">
+            تسجيل الدخول 🚀
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ================= TOAST ================= -->
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
